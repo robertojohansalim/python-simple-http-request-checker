@@ -2,5 +2,5 @@
 
 How to run:
 ```
-PORT=8083 OUTPUT_DIR=request_dump python3 main.py
+PORT=8080 OUTPUT_DIR=dumps python3 main.py
 ```
